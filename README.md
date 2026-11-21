@@ -12,12 +12,13 @@ An illustrated, interactive space-exploration storybook that turns clues left by
 
 | Resource | Link |
 |---|---|
-| Project website | [Still Out There — Live Website](https://nouramaherelamin.github.io/nasa/) |
-| QR code destination | [NASA Cosmic Keepers — GitHub Repository](https://github.com/nouramaherelamin/NASA-Cosmic-Keepers) |
+| **Official competition submission website (QR destination)** | [Still Out There — Submitted Website](http://161.97.177.180:8080/nourrav.nasa.cosmic.keepers/) |
+| GitHub Pages version | [Still Out There — GitHub Pages](https://nouramaherelamin.github.io/nasa/) |
+| Source repository | [NASA Cosmic Keepers — GitHub](https://github.com/nouramaherelamin/NASA-Cosmic-Keepers) |
 | Interactive Oppy prototype | [Open the Oppy Case](https://oppycase-9imm5qfa.manus.space/) |
 | Project demonstration | [View the presentation and demonstration folder](https://drive.google.com/drive/folders/1dc7oOU-Hl2QI1xwsGX9NDEk9kgv9LvIC) |
 
-The QR code supplied with the project encodes the **NASA Cosmic Keepers GitHub repository**. The repository is the QR destination; the live website and interactive Oppy prototype are linked separately above.
+The QR code supplied with the project opens the **website submitted for the NASA Space Apps Challenge**: [http://161.97.177.180:8080/nourrav.nasa.cosmic.keepers/](http://161.97.177.180:8080/nourrav.nasa.cosmic.keepers/). The GitHub Pages version and source repository are provided separately for reference.
 
 ---
 
@@ -33,10 +34,10 @@ Watch the project walkthrough:
 
 ## 📱 Scan the Project QR Code
 
-Scan the QR code below to open the project repository:
+Scan the QR code below to open the **official website submitted for the competition**:
 
 <p align="center">
-  <img src="./QR%20Code.jpeg" alt="QR code for the NASA Cosmic Keepers project" width="260">
+  <img src="./QR%20Code.jpeg" alt="QR code linking to the Still Out There website submitted for NASA Space Apps Challenge" width="260">
 </p>
 
 ## 🌍 About the Challenge
@@ -256,11 +257,11 @@ No NASA logos were used, as stated in the project presentation. This is a studen
 
 ## 📱 QR Code
 
-The QR image supplied with the project was decoded and its destination is:
+The QR image supplied with the project opens the competition-submitted website:
 
-[ NASA Cosmic Keepers — GitHub Repository ](https://github.com/nouramaherelamin/NASA-Cosmic-Keepers)
+[Still Out There — Submitted Website](http://161.97.177.180:8080/nourrav.nasa.cosmic.keepers/)
 
-The live project website and the interactive Oppy prototype are listed separately in **Explore the Project** above.
+The GitHub Pages version and source repository are listed separately in **Explore the Project** above.
 
 ---
 
