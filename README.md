@@ -13,8 +13,6 @@ An illustrated, interactive space-exploration storybook that turns clues left by
 | Resource | Link |
 |---|---|
 | **Official competition submission website (QR destination)** | [Still Out There — Submitted Website](http://161.97.177.180:8080/nourrav.nasa.cosmic.keepers/) |
-| GitHub Pages version | [Still Out There — GitHub Pages](https://nouramaherelamin.github.io/nasa/) |
-| Source repository | [NASA Cosmic Keepers — GitHub](https://github.com/nouramaherelamin/NASA-Cosmic-Keepers) |
 | Interactive Oppy prototype | [Open the Oppy Case](https://oppycase-9imm5qfa.manus.space/) |
 | Project demonstration | [View the presentation and demonstration folder](https://drive.google.com/drive/folders/1dc7oOU-Hl2QI1xwsGX9NDEk9kgv9LvIC) |
 
