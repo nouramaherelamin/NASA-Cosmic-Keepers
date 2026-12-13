@@ -270,11 +270,3 @@ The GitHub Pages version and source repository are listed separately in **Explor
 *Still Out There* helps students turn mission traces into questions, evidence, and new understanding.
 
 **Open a case. Follow the clues. Discover what is still out there.**
-
----
-
-## Project status
-
-**Where this came from.** Hackathon project: Noura's individual technical contribution to a 2026 NASA Space Apps Challenge team submission.
-
-**What I checked.** `Index.html` is a single static page with an embedded demo video; it was not rendered here, and the competition URL in the README was not re-checked.
